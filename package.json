@@ -1,0 +1,24 @@
+{
+  "name": "agentic-github-resolver",
+  "version": "1.0.0",
+  "description": "Autonomous GitHub Issue Triage & Bug Resolver Agent using LangGraph, RAG, and MCP in TypeScript",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "mcp-server": "tsx src/mcp/server.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.37",
+    "@langchain/langgraph": "^0.2.45",
+    "@modelcontextprotocol/sdk": "^1.5.0",
+    "zod": "^3.24.1",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
